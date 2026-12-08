@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates marker clustering and marker-template customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation shows how large collections of geographic markers can be grouped into clusters to improve readability and performance when multiple markers overlap in the same region. The sample also demonstrates marker templates, multiple marker groups, and customization techniques that help present location data more effectively within interactive map visualizations.
+This sample demonstrates marker clustering and marker-template customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a Blazor WebAssembly application (.NET 10). The implementation shows how large collections of geographic markers can be grouped into clusters to improve readability and performance when multiple markers overlap in the same region. The sample also demonstrates marker templates, multiple marker groups, and customization techniques that help present location data more effectively within interactive map visualizations.
 
 **Examples**: 
 
@@ -29,22 +29,21 @@ https://help.syncfusion.com/chart-sdk/blazor/maps/markers#marker-clustering
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- Visual Studio 2026 or Visual Studio Code
+- .NET SDK 10.0 or later
 
 ## How to Run the Project
 
 **Visual Studio 2022**
 
 1. Clone or download this repository.
-2. Open the solution file:
+2. Open the project file:
 
-   `CustomizeMarkCluster.sln`
+   `CustomizeMarkCluster.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 
